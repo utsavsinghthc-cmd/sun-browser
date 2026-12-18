@@ -4,6 +4,11 @@
   "description": "SUN BROWSER - an independent Windows desktop browser",
   "main": "src/main.js",
   "author": "SUN BROWSER",
+  "homepage": "https://utsavsinghthc-cmd.github.io/sun-browser/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/utsavsinghthc-cmd/sun-browser.git"
+  },
   "license": "MIT",
   "scripts": {
     "start": "electron .",

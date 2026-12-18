@@ -26,9 +26,6 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
-      - name: Stamp current app version into website
-        run: node scripts/stamp-site-version.js
-
       - name: Configure Pages
         uses: actions/configure-pages@v5
 

@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; frame-src 'self'; img-src 'self'; object-src 'none'; script-src 'self'; style-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; connect-src 'self' https://api.github.com; frame-src 'self'; img-src 'self'; object-src 'none'; script-src 'self'; style-src 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#191722">
   <title>SUN BROWSER - A brighter way to browse</title>
   <meta name="description" content="Meet SUN BROWSER, an independent Chromium-powered browser for Windows.">
-  <link rel="icon" href="../assets/sun-logo.ico">
+  <link rel="icon" href="assets/sun-logo.ico">
   <link rel="stylesheet" href="site.css">
   <script src="site-config.js"></script>
   <script src="site.js" defer></script>
@@ -15,7 +15,7 @@
 <body>
   <header class="site-header">
     <a class="brand" href="#" aria-label="SUN BROWSER home">
-      <img src="../assets/sun-logo.webp" alt="">
+      <img src="assets/sun-logo.webp" alt="">
       <span>SUN <b>BROWSER</b></span>
     </a>
     <nav aria-label="Main navigation">
@@ -37,11 +37,11 @@
           <a class="button primary download-link" data-download-link aria-disabled="true">Download SUN BROWSER</a>
           <a class="button secondary" data-repo-link aria-disabled="true">View Source Code</a>
         </div>
-        <p class="download-status" data-download-status role="status">Coming Soon — the official Windows x64 installer has not been published yet.</p>
-        <p class="version">Windows 10/11 · 64-bit (x64) · Version <strong id="app-version">2.0.0</strong></p>
+        <p class="download-status" data-download-status role="status">Checking the latest published Windows x64 release…</p>
+        <p class="version">Windows 10/11 · 64-bit (x64) · Version <strong id="app-version">Checking…</strong></p>
       </div>
       <div class="hero-art">
-        <img src="../assets/sun-logo.webp" alt="The original SUN BROWSER sun logo">
+        <img src="assets/sun-logo.webp" alt="The original SUN BROWSER sun logo">
         <span class="sun-glow"></span>
       </div>
     </section>
@@ -58,7 +58,7 @@
           <div class="address-preview">Search or enter address</div>
           <b>SUN BROWSER</b>
         </div>
-        <iframe title="SUN BROWSER new-tab preview" src="../src/home.html" loading="lazy" tabindex="-1"></iframe>
+        <iframe title="SUN BROWSER new-tab preview" src="home-preview.html" loading="lazy" tabindex="-1"></iframe>
       </div>
       <p class="caption">SUN BROWSER home screen preview</p>
     </section>
@@ -80,7 +80,7 @@
       <div class="founder-card">
         <div class="founder-mark">
           <span class="founder-orbit"></span>
-          <img src="../assets/sun-logo.webp" alt="SUN BROWSER sun logo">
+          <img src="assets/sun-logo.webp" alt="SUN BROWSER sun logo">
         </div>
         <div class="founder-copy">
           <p class="eyebrow">MEET THE FOUNDER</p>
@@ -95,15 +95,15 @@
     <section class="download section" id="download">
       <p class="eyebrow">READY WHEN YOU ARE</p>
       <h2>Make room for a little sunshine.</h2>
-      <p>The SUN BROWSER installer will be available here after it is published on official hosting.</p>
+      <p>The latest Windows installer is served directly from the official SUN BROWSER GitHub Release when one is published.</p>
       <a class="button primary download-link" data-download-link aria-disabled="true">Download SUN BROWSER</a>
-      <p class="download-status" data-download-status role="status">Coming Soon — no installer download is available yet.</p>
-      <p class="release-meta">Windows 10/11 · 64-bit (x64) · Version <strong id="download-version">2.0.0</strong></p>
+      <p class="download-status" data-download-status role="status">Checking the latest published Windows x64 release…</p>
+      <p class="release-meta">Windows 10/11 · 64-bit (x64) · Version <strong id="download-version">Checking…</strong></p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <a class="brand small" href="#" aria-label="SUN BROWSER home"><img src="../assets/sun-logo.webp" alt=""><span>SUN <b>BROWSER</b></span></a>
+    <a class="brand small" href="#" aria-label="SUN BROWSER home"><img src="assets/sun-logo.webp" alt=""><span>SUN <b>BROWSER</b></span></a>
     <div><a href="about.html">About the founder</a><a href="privacy.html">Privacy policy</a><a data-repo-link aria-disabled="true">View Source Code</a><a href="#download">Download</a></div>
     <p>Built with passion by Utsav Singh · Independent project · Built with Electron and Chromium</p>
   </footer>
