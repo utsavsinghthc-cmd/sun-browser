@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0}
+body{color:#fff;font:15px Inter,"Segoe UI",Arial,sans-serif;background:#191722 url("../assets/sun-wallpaper.svg") center/cover no-repeat fixed}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(18,18,28,.25),rgba(17,17,26,.1) 34%,rgba(16,16,24,.56)),linear-gradient(90deg,rgba(18,18,28,.18),transparent 55%,rgba(18,18,28,.12));pointer-events:none}
+.home{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:100%;padding:28px 5.2vw 24px}
+.topbar{display:flex;align-items:center;justify-content:space-between}
+.wordmark{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:15px;font-weight:800;letter-spacing:2px}
+.wordmark img{width:36px;height:36px;object-fit:contain;border-radius:50%}
+.wordmark b{font-weight:400;color:#ffd27a}
+.tagline{color:#ffffffa8;font-size:12px;letter-spacing:.08em}
+.welcome{width:min(560px,100%);margin:0 auto;text-align:center;transform:translateY(-1vh)}
+.logo{width:104px;height:104px;object-fit:contain;border-radius:50%;box-shadow:0 10px 40px #ffb34e30}
+.eyebrow{margin:23px 0 11px;color:#ffd27a;font-size:10px;font-weight:700;letter-spacing:.28em}
+h1{margin:0 0 29px;font-size:clamp(38px,6vw,62px);line-height:1.04;letter-spacing:-.045em;text-shadow:0 3px 28px #0005}
+.search{height:58px;display:flex;align-items:center;gap:12px;padding:6px 7px 6px 20px;background:#ffffffed;border:1px solid #fff;border-radius:17px;box-shadow:0 15px 50px #100f1b45}
+.search-icon{font-size:28px;line-height:1;color:#867e72}
+.search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#24212a;font:14px inherit}
+.search input::placeholder{color:#898591}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none}
+.search button{width:44px;height:44px;border:0;border-radius:12px;background:#f1ae4d;color:#292016;font-size:24px;cursor:pointer;transition:background .15s,transform .15s}
+.search button:hover{background:#ffc36a;transform:translateX(2px)}
+.shortcuts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:24px}
+.shortcuts a{display:flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid #ffffff26;border-radius:13px;background:#19182347;color:#fff;text-decoration:none;font-size:12px;backdrop-filter:blur(14px);transition:background .15s,border-color .15s,transform .15s}
+.shortcuts a:hover{transform:translateY(-2px);background:#ffffff24;border-color:#ffffff60}
+.shortcut-icon{width:23px;height:23px;display:grid;place-items:center;border-radius:8px;background:#ffffffeb;color:#25232a;font-weight:800;font-size:12px}
+.youtube{background:#ffdfdb;color:#d72828}
+.github{background:#e8e5f1;color:#302c3c}
+.wiki{background:#e8edfa;color:#315d9f;font-family:Georgia,serif}
+footer{text-align:center;color:#ffffffa8;font-size:11px;letter-spacing:.08em}
+@media(max-width:600px){.home{padding:20px 20px 18px}.tagline{font-size:10px}.welcome{transform:translateY(-2vh)}.logo{width:82px;height:82px}.shortcuts{gap:8px}.shortcuts a{padding:9px 11px}}
+@media(max-height:650px){.home{padding-top:14px;padding-bottom:12px}.welcome{transform:none}.logo{width:66px;height:66px}.eyebrow{margin:12px 0 7px}h1{margin-bottom:18px;font-size:42px}.search{height:50px}.search button{height:38px;width:38px}.shortcuts{margin-top:14px}footer{font-size:10px}}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16141d">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action https://duckduckgo.com; img-src 'self'; object-src 'none'; script-src 'self'; style-src 'self'">
+  <title>New Tab - SUN Browser</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <main class="home">
+    <header class="topbar">
+      <a class="wordmark" href="home.html" aria-label="SUN Browser home">
+        <img src="../assets/sun-logo.webp" alt="">
+        <span>SUN <b>BROWSER</b></span>
+      </a>
+      <span class="tagline">Your window to the web</span>
+    </header>
+
+    <section class="welcome" aria-label="Search the web">
+      <img class="logo" src="../assets/sun-logo.webp" alt="SUN Browser sun logo">
+      <p class="eyebrow">A LITTLE MORE SUNSHINE</p>
+      <h1>A brighter way<br>to browse.</h1>
+      <form class="search" action="https://duckduckgo.com/" method="get" role="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input name="q" type="search" placeholder="Search the web or enter a URL" aria-label="Search the web">
+        <button type="submit" aria-label="Search">→</button>
+      </form>
+      <nav class="shortcuts" aria-label="Quick links">
+        <a href="https://www.google.com"><span class="shortcut-icon google">G</span>Google</a>
+        <a href="https://www.youtube.com"><span class="shortcut-icon youtube">▶</span>YouTube</a>
+        <a href="https://github.com"><span class="shortcut-icon github">⌘</span>GitHub</a>
+        <a href="https://www.wikipedia.org"><span class="shortcut-icon wiki">W</span>Wikipedia</a>
+      </nav>
+    </section>
+
+    <footer>Take a breath. The web is yours.</footer>
+  </main>
+  <script src="home.js"></script>
+</body>
+</html>

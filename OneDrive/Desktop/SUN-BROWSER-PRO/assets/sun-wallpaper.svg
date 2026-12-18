@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#29263e"/>
+      <stop offset=".43" stop-color="#76506b"/>
+      <stop offset=".73" stop-color="#e49461"/>
+      <stop offset="1" stop-color="#f8c779"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".53" r=".42">
+      <stop offset="0" stop-color="#ffe4a0" stop-opacity=".95"/>
+      <stop offset=".22" stop-color="#ffbf73" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#ffbf73" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#59465c"/>
+      <stop offset="1" stop-color="#272b3b"/>
+    </linearGradient>
+    <linearGradient id="foreground" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#40394f"/>
+      <stop offset="1" stop-color="#202535"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <circle cx="1390" cy="525" r="118" fill="#ffe5ab" opacity=".82" filter="url(#blur)"/>
+  <circle cx="1390" cy="525" r="72" fill="#fff0c7" opacity=".9"/>
+  <path d="M0 595Q245 477 470 560T930 542Q1175 456 1390 533T1920 495V1080H0Z" fill="#d28d79" opacity=".28"/>
+  <path d="M0 695 225 543l164 113 198-205 227 197 160-147 255 198 180-176 218 175 179-154 114 66v470H0Z" fill="url(#ridge)" opacity=".8"/>
+  <path d="m0 790 273-181 173 101 193-93 265 159 174-132 255 132 189-153 214 135 184-117v439H0Z" fill="#38364b"/>
+  <path d="M0 839q239-113 438-20t424 2q191-111 362-8t378-18q167-79 318-11v296H0Z" fill="url(#foreground)"/>
+  <path d="M0 949q241-87 463-20t450 0q225-91 449-4t558-19v174H0Z" fill="#202536" opacity=".8"/>
+  <g fill="#f3c183" opacity=".16">
+    <path d="M0 712q163-65 306 0t306 8v14q-153-44-306-3T0 739Z"/>
+    <path d="M1130 707q177-56 352 12t438 1v15q-242 39-438-3t-352-12Z"/>
+  </g>
+</svg>

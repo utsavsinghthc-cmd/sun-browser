@@ -1,0 +1,42 @@
+{
+  "name": "sun-browser",
+  "version": "2.0.0",
+  "description": "SUN BROWSER - an independent Windows desktop browser",
+  "main": "src/main.js",
+  "author": "SUN BROWSER",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test",
+    "dist": "electron-builder --win nsis --x64",
+    "pack": "electron-builder --dir --x64"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "in.sunbrowser.desktop",
+    "productName": "SUN BROWSER",
+    "asar": true,
+    "directories": { "output": "dist" },
+    "files": ["src/**/*", "assets/**/*", "package.json"],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "icon": "assets/sun-logo.ico",
+      "executableName": "SUN-BROWSER",
+      "artifactName": "SUN-BROWSER-Setup-${version}-x64.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SUN BROWSER",
+      "uninstallDisplayName": "SUN BROWSER"
+    }
+  }
+}

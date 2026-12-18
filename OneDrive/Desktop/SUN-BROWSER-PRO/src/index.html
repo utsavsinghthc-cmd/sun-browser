@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'self'; img-src 'self'; object-src 'none'; script-src 'self'; style-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SUN BROWSER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="tabs" id="tabs"></div>
+    <button id="newTab" title="New tab">＋</button>
+    <div class="window-actions">
+      <button id="min" title="Minimize">−</button>
+      <button id="max" title="Maximize">□</button>
+      <button id="quit" title="Close">×</button>
+    </div>
+  </header>
+  <nav>
+    <div class="navbuttons">
+      <button data-nav="back" title="Back">←</button>
+      <button data-nav="forward" title="Forward">→</button>
+      <button data-nav="reload" title="Reload">⟳</button>
+      <button data-nav="home" title="Home">⌂</button>
+    </div>
+    <form id="addressForm">
+      <span class="lock" aria-hidden="true">◈</span>
+      <input id="address" autocomplete="off" spellcheck="false" placeholder="Search or enter address" aria-label="Search or enter address">
+      <button class="go" type="submit" title="Go">↵</button>
+    </form>
+    <div class="tools">
+      <button id="shield" title="SUN Shields">☀</button>
+      <button id="bookmark" title="Bookmark">☆</button>
+      <button id="devtools" title="Inspect">⌘</button>
+      <button id="menu" title="Menu">⋮</button>
+    </div>
+  </nav>
+  <div id="menuPanel" class="menu hidden">
+    <button data-action="new-private">New private tab</button>
+    <button data-action="history">History</button>
+    <button data-action="bookmarks">Bookmarks</button>
+    <button data-action="downloads">Downloads</button>
+    <button data-action="devtools">Developer tools</button>
+    <button data-action="about">About SUN BROWSER</button>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
